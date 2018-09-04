@@ -1,1 +1,1 @@
-Welcome to the danny-learning wiki!
+Welcome to the danny-learning wiki! Please refer to [[here|Installation#alternative-methods]].
