@@ -1,6 +1,6 @@
 This is the installation page of danny-learning.
 # Getting started
-Here is how to get started.
+Here is how to get started.[[here|Installation#alternative-methods]]
 # Contribute
 For contributions see the [[contributing]] guide.
 # Alternative method
